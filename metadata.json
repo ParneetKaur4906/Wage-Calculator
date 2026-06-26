@@ -1,0 +1,6 @@
+{
+  "name": "Farm Labour Attendance & Salary Management",
+  "description": "Manage farm labour records, track daily attendance (Present/Absent/Half Day), calculate wages, and log payments with full English and Hindi bilingual support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
